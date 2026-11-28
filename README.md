@@ -1,9 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
-  <img src="docs/logo.svg" width="80" alt="Incognito Chat logo">
-</picture>
-
-# incognitochat.me
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo.svg" width="56" align="absmiddle" alt="">
+  </picture>
+  &nbsp;incognitochat.me
+</h1>
 
 The website of [Incognito Chat](https://github.com/incognitochat/incognitochat):
 what it is, its official addresses, how to verify the app, the latest
