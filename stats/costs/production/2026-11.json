@@ -13,7 +13,7 @@
       "Amazon API Gateway": 0.0002,
       "Amazon DynamoDB": 0.0004,
       "Amazon Simple Storage Service": 0.0015,
-      "Tax": 1.24
+      "Tax": 1.35
     },
     "2026-11-09": {
       "AWS Secrets Manager": 0.0136,
@@ -131,6 +131,15 @@
       "Amazon DynamoDB": 0.0006,
       "Amazon Simple Storage Service": 0.0034,
       "AmazonCloudWatch": 0.143
+    },
+    "2026-11-29": {
+      "AWS Cost Explorer": 0.01,
+      "AWS Key Management Service": 0.0034,
+      "AWS WAF": 0.3689,
+      "Amazon API Gateway": 0.0007,
+      "Amazon DynamoDB": 0.0024,
+      "Amazon Simple Storage Service": 0.0035,
+      "AmazonCloudWatch": 0.1605
     }
   },
   "estimated": [
@@ -161,7 +170,8 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "month": "2026-11"
 }
