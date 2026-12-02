@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "days": {
+    "2026-12-01": {
+      "AWS WAF": 0.2075,
+      "Amazon API Gateway": 0.0001,
+      "Amazon DynamoDB": 0.0006,
+      "Amazon Simple Storage Service": 0.0019,
+      "AmazonCloudWatch": 0.0182,
+      "Tax": 0.05
+    }
+  },
+  "estimated": [
+    "2026-12-01"
+  ],
+  "month": "2026-12"
+}
