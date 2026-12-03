@@ -2,16 +2,24 @@
   "currency": "USD",
   "days": {
     "2026-12-01": {
-      "AWS WAF": 0.2075,
-      "Amazon API Gateway": 0.0001,
+      "AWS WAF": 0.3553,
+      "Amazon API Gateway": 0.0002,
       "Amazon DynamoDB": 0.0006,
-      "Amazon Simple Storage Service": 0.0019,
-      "AmazonCloudWatch": 0.0182,
-      "Tax": 0.05
+      "Amazon Simple Storage Service": 0.0033,
+      "AmazonCloudWatch": 0.0291,
+      "Tax": 0.16
+    },
+    "2026-12-02": {
+      "AWS Cost Explorer": 0.01,
+      "AWS WAF": 0.3106,
+      "Amazon DynamoDB": 0.0001,
+      "Amazon Simple Storage Service": 0.0029,
+      "AmazonCloudWatch": 0.0267
     }
   },
   "estimated": [
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
   "month": "2026-12"
 }
