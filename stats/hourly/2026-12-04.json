@@ -19,11 +19,11 @@
     0,
     1,
     0,
-    null,
-    null,
-    null,
-    null,
-    null
+    0,
+    0,
+    0,
+    0,
+    0
   ],
   "date": "2026-12-04",
   "media_bytes": [
@@ -46,11 +46,11 @@
     0,
     0,
     0,
-    null,
-    null,
-    null,
-    null,
-    null
+    0,
+    0,
+    0,
+    0,
+    0
   ],
   "messages": [
     3,
@@ -72,10 +72,10 @@
     2,
     0,
     0,
-    null,
-    null,
-    null,
-    null,
-    null
+    0,
+    0,
+    0,
+    0,
+    0
   ]
 }
