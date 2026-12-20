@@ -7,7 +7,7 @@
       "Amazon DynamoDB": 0.0006,
       "Amazon Simple Storage Service": 0.0033,
       "AmazonCloudWatch": 0.0291,
-      "Tax": 1.79
+      "Tax": 1.93
     },
     "2026-12-02": {
       "AWS Cost Explorer": 0.01,
@@ -119,12 +119,20 @@
     },
     "2026-12-18": {
       "AWS Cost Explorer": 0.01,
-      "AWS Key Management Service": 0.0023,
+      "AWS Key Management Service": 0.0026,
       "AWS Payment Cryptography": 0.0002,
-      "AWS WAF": 0.281,
+      "AWS WAF": 0.355,
       "Amazon DynamoDB": 0.0002,
-      "Amazon Simple Storage Service": 0.0028,
-      "AmazonCloudWatch": 0.1103
+      "Amazon Simple Storage Service": 0.0033,
+      "AmazonCloudWatch": 0.1324
+    },
+    "2026-12-19": {
+      "AWS Cost Explorer": 0.01,
+      "AWS Key Management Service": 0.0024,
+      "AWS Payment Cryptography": 0.0002,
+      "AWS WAF": 0.3548,
+      "Amazon Simple Storage Service": 0.0032,
+      "AmazonCloudWatch": 0.1324
     }
   },
   "estimated": [
@@ -145,7 +153,8 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
   "month": "2026-12"
 }
