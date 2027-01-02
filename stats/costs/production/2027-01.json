@@ -1,0 +1,16 @@
+{
+  "currency": "USD",
+  "days": {
+    "2027-01-01": {
+      "AWS Cost Explorer": 0.01,
+      "AWS WAF": 0.3548,
+      "Amazon Simple Storage Service": 0.0031,
+      "AmazonCloudWatch": 0.0292,
+      "Tax": 0.09
+    }
+  },
+  "estimated": [
+    "2027-01-01"
+  ],
+  "month": "2027-01"
+}
